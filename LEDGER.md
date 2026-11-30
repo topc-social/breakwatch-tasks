@@ -30,3 +30,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 22 | 2026-11-02 | Kamal Khatwani (via Claude) | Work (99%) on #8: Find popular repos (1,000+ stars) still calling retired AI models | 6,435 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/8 |
 | 23 | 2026-11-02 | Kamal Khatwani | Idea (1%) for #14: Update the YC answers with this week's evidence | 12 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/14 |
 | 24 | 2026-11-02 | Kamal Khatwani (via Claude) | Work (99%) on #14: Update the YC answers with this week's evidence | 1,188 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/14 |
+| 25 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #20: Say only what Breakwatch does today on its pages | 4 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/20 |
+| 26 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on #20: Say only what Breakwatch does today on its pages | 346 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/20 |
