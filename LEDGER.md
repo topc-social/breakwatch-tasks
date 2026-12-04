@@ -38,3 +38,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 30 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #22: Rebuild the Breakwatch page like the Phusphus and Profiley ones | 13,365 | provisional | https://github.com/kamal0808/breakwatch/pull/5 |
 | 31 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #23: Landing page v2: hero that states the problem, who it is for and what it does, plus real-data graphics | 27 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/23 |
 | 32 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #23: Landing page v2: hero that states the problem, who it is for and what it does, plus real-data graphics | 2,673 | provisional | https://github.com/topc-social/breakwatch-tasks/issues/23 |
+| 33 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #16: Move breakwatch.topc.social off Netlify to Cloudflare | 12 | provisional | https://github.com/kamal0808/breakwatch/pull/2 |
+| 34 | 2026-12-05 | Kamal Khatwani | Work (99%) on #16: Move breakwatch.topc.social off Netlify to Cloudflare | 1,188 | provisional | https://github.com/kamal0808/breakwatch/pull/2 |
